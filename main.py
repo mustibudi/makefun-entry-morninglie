@@ -1,13 +1,13 @@
-"""The lie told at 6:48, written to /output/entry.txt."""
+"""The lie told at 10:47, written to /output/entry.txt."""
 
 from pathlib import Path
 
 OUTPUT = Path("/output/entry.txt")
 
 SENTENCE = (
-    "At 6:48 I promise myself a four-minute shower, a real breakfast "
-    "and a reply to my sister before work — knowing the rice wins "
-    "and she gets a voice note at midnight."
+    "Every night at 10:47 I set a 5:30 alarm and lay out my running "
+    "shoes, sincerely believing tomorrow-me will use them \u2014 three "
+    "weeks on, they still have the tags on."
 )
 
 
